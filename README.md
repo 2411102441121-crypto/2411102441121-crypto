@@ -45,4 +45,4 @@ Git • GitHub • Android Studio • Cisco Packet Tracer
 ### Contact
 
 Email: aulianeha6@gmail.com
-LinkedIn: [your-linkedin](https://www.linkedin.com/in/aulia-neha-iswantoro-19ba57320?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
+LinkedIn: [Aulia Neha Iswantoro](https://www.linkedin.com/in/aulia-neha-iswantoro-19ba57320?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
